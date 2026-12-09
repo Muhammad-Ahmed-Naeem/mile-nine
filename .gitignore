@@ -1,0 +1,101 @@
+# ==============================================================================
+# MILE NINE - Unreal Engine 5.3.2 (.gitignore)
+# ==============================================================================
+# IMPORTANT - Do NOT ignore:
+#   - Source/
+#   - Config/
+#   - Content/ (except local Content/Developers/)
+#   - *.uproject
+#   - Docs/, AGENTS.md, README.md, .gitattributes, .gitignore
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# Unreal Engine Generated Folders (root and inside Plugins/)
+# ------------------------------------------------------------------------------
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/Receipts/
+
+# Local per-developer scratch assets
+/Content/Developers/
+
+# Packaged / Staged / Exported builds
+/Releases/
+/Packaged/
+/StagedBuilds/
+/ArchivedBuilds/
+/Windows/
+/WindowsNoEditor/
+
+# Profiling captures, crash dumps, and logs outside Saved/
+*.log
+*.dmp
+*.utrace
+*.uestats
+*.ue4stats
+
+# ------------------------------------------------------------------------------
+# Visual Studio 2022 & Generated IDE Project Files
+# (Regenerate via right-click .uproject -> Generate Visual Studio project files)
+# ------------------------------------------------------------------------------
+.vs/
+.vscode/
+.idea/
+.clangd/
+compile_commands.json
+
+*.sln
+*.slnx
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.db-*
+*.VC.opendb
+*.VC.VC.opendb
+*.ipch
+*.vcxproj
+*.vcxproj.*
+*.tlog
+*.aps
+*.ncb
+*.bsc
+*.sbr
+
+# Stray compiler intermediates outside Intermediate/ or Binaries/
+*.obj
+*.pch
+*.pdb
+*.idb
+*.ilk
+*.exp
+
+# ------------------------------------------------------------------------------
+# Operating System & Editor Temp Files
+# ------------------------------------------------------------------------------
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+*.tmp
+*.bak
+*.swp
+*.swo
+~$*
+
+# ------------------------------------------------------------------------------
+# Local Environment / Secrets
+# ------------------------------------------------------------------------------
+.env
+.env.local
